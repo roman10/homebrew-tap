@@ -1,6 +1,6 @@
 cask "mcode" do
-  version "0.2.9"
-  sha256 "8681b5fce3e4a9a44b2549d75d1a2cfaf47412b691187bf081239ebe51290e57"
+  version "0.2.10"
+  sha256 "ea5c3f855deebc6e9682105007a27bb067450c3d8c833c27d43bc678f25b2d6e"
 
   url "https://github.com/roman10/mcode/releases/download/v#{version}/mcode-#{version}-arm64.dmg"
   name "mcode"
